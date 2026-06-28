@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+browser-profile/
+captures/
+notes/
+
+.env
+.env.*
+*.log
+*.tsbuildinfo
+
+node_modules/
+frontend/node_modules/
+frontend/dist/
+browser-profile-snapshot/
+
+# Local/private course materials. Keep sanitized examples under examples/.
+保险经济学/

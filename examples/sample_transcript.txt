@@ -1,0 +1,2 @@
+﻿[00:00-00:12] This sample lesson introduces a key concept.
+[00:13-00:30] The teacher says this part may be important for the exam.
